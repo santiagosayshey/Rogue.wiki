@@ -1,6 +1,7 @@
 Project Idea:
 
 - ??
+-- pr05, 3-5pm SESSION
 
 Version Control:
 
