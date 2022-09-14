@@ -12,7 +12,7 @@ Version Control:
 Plan Document:
 - allocate tasks in issue #4. 
 - ?timeplan? from major prac
-- ?mindmap? from ISE
+- ?mindmap? from ISE https://app.diagrams.net/
 - ?unitTesting? do we need to come back to this during project execution?
 
 Assign Groups:
